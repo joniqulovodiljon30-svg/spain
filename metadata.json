@@ -1,0 +1,7 @@
+{
+  "name": "Odilxon AI Exam Platform",
+  "description": "Multi-language interactive exam platform powered by AI.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

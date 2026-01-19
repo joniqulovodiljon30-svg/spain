@@ -1,0 +1,131 @@
+import { ExamData, TaskType } from "../types";
+
+export const SPANISH_FINAL_D: ExamData = {
+  id: "static_spanish_final_D",
+  language: "es",
+  variant: "D",
+  listeningText: "Hola, me llamo Elena. Soy profesora de español en una escuela pequeña. Vivo en una casa blanca cerca del mar. Me gusta caminar por la playa por las mañanas antes de trabajar. No me gusta el café, prefiero beber té verde.",
+  isAudioUrl: false,
+  listeningQuestions: [
+    { id: "ld_1", statement: "Elena es doctora. (True/False)", isTrue: false },
+    { id: "ld_2", statement: "Ella vive cerca del mar. (True/False)", isTrue: true },
+    { id: "ld_3", statement: "Le gusta caminar por las noches. (True/False)", isTrue: false },
+    { id: "ld_4", statement: "Elena prefiere el té al café. (True/False)", isTrue: true },
+    { id: "ld_5", statement: "Su casa es de color azul. (True/False)", isTrue: false }
+  ],
+  essayPrompt: "Escribe sobre 'Mis vacaciones ideales' o 'Un día en mi vida'.",
+  tasks: [
+    {
+      id: "sec_1_d",
+      type: TaskType.SER_ESTAR,
+      title: "1. Ser vs Estar - Advanced Context",
+      description: "Gapning mantiqiy mazmunidan kelib chiqib SER yoki ESTAR fe'llarini qo'ying.",
+      questions: [
+        { id: "qd_1", instruction: "Complete:", sentenceParts: ["Mi tío (SER)", "una persona muy optimista."], correctAnswer: "es", infinitive: "ser" },
+        { id: "qd_2", instruction: "Complete:", sentenceParts: ["La farmacia (ESTAR)", "frente al hospital."], correctAnswer: "está", infinitive: "estar" },
+        { id: "qd_3", instruction: "Complete:", sentenceParts: ["(SER)", "las cinco de la tarde."], correctAnswer: "Son", infinitive: "ser" },
+        { id: "qd_4", instruction: "Complete:", sentenceParts: ["El agua", "muy fría hoy."], correctAnswer: "está", infinitive: "estar" },
+        { id: "qd_5", instruction: "Complete:", sentenceParts: ["Nosotros", "primos de sangre."], correctAnswer: "somos", infinitive: "ser" },
+        { id: "qd_6", instruction: "Complete:", sentenceParts: ["La película", "muy aburrida."], correctAnswer: "es", infinitive: "ser" },
+        { id: "qd_7", instruction: "Complete:", sentenceParts: ["Mis llaves", "perdidas en la casa."], correctAnswer: "están", infinitive: "estar" },
+        { id: "qd_8", instruction: "Complete:", sentenceParts: ["Tú", "un gran músico."], correctAnswer: "eres", infinitive: "ser" },
+        { id: "qd_9", instruction: "Complete:", sentenceParts: ["El cielo", "despejado esta noche."], correctAnswer: "está", infinitive: "estar" },
+        { id: "qd_10", instruction: "Complete:", sentenceParts: ["La ciudad de Samarcanda", "muy antigua."], correctAnswer: "es", infinitive: "ser" },
+        { id: "qd_11", instruction: "Complete:", sentenceParts: ["Ellos", "preocupados por el examen."], correctAnswer: "están", infinitive: "estar" },
+        { id: "qd_12", instruction: "Complete:", sentenceParts: ["Vosotros", "muy inteligentes."], correctAnswer: "sois", infinitive: "ser" },
+        { id: "qd_13", instruction: "Complete:", sentenceParts: ["El reloj", "de oro puro."], correctAnswer: "es", infinitive: "ser" },
+        { id: "qd_14", instruction: "Complete:", sentenceParts: ["Yo", "en el centro comercial."], correctAnswer: "estoy", infinitive: "estar" },
+        { id: "qd_15", instruction: "Complete:", sentenceParts: ["Usted", "muy amable con nosotros."], correctAnswer: "es", infinitive: "ser" },
+        { id: "qd_16", instruction: "Complete:", sentenceParts: ["La nieve", "blanca y brillante."], correctAnswer: "es", infinitive: "ser" },
+        { id: "qd_17", instruction: "Complete:", sentenceParts: ["Las flores", "en el jarrón."], correctAnswer: "están", infinitive: "estar" },
+        { id: "qd_18", instruction: "Complete:", sentenceParts: ["Ella", "de Argentina."], correctAnswer: "es", infinitive: "ser" },
+        { id: "qd_19", instruction: "Complete:", sentenceParts: ["Hoy el café", "amargo."], correctAnswer: "está", infinitive: "estar" },
+        { id: "qd_20", instruction: "Complete:", sentenceParts: ["¿Dónde", "tu perro ahora?"], correctAnswer: "está", infinitive: "estar" }
+      ]
+    },
+    {
+      id: "sec_2_d",
+      type: TaskType.REFLEXIVE,
+      title: "2. Verbos Reflexivos - Self Care & Routine",
+      description: "O'zlik fellarini (Reflexive) qavs ichidagi shaxslarga moslab tuslang.",
+      questions: [
+        { id: "qd_21", instruction: "cortarse", sentenceParts: ["Mi hermana", "el flequillo sola."], correctAnswer: "se corta" },
+        { id: "qd_22", instruction: "ducharse", sentenceParts: ["Yo", "con agua fría."], correctAnswer: "me ducho" },
+        { id: "qd_23", instruction: "maquillarse", sentenceParts: ["Ella", "para la boda."], correctAnswer: "se maquilla" },
+        { id: "qd_24", instruction: "peinarse", sentenceParts: ["Ellos", "con gel."], correctAnswer: "se peinan" },
+        { id: "qd_25", instruction: "prepararse", sentenceParts: ["Tengo que", "para salir."], correctAnswer: "prepararme" },
+        { id: "qd_26", instruction: "quitarse", sentenceParts: ["Nosotros", "las chaquetas."], correctAnswer: "nos quitamos" },
+        { id: "qd_27", instruction: "sentarse", sentenceParts: ["Tú", "en el lugar equivocado."], correctAnswer: "te sientas" },
+        { id: "qd_28", instruction: "afeitarse", sentenceParts: ["Mi padre", "con espuma."], correctAnswer: "se afeita" },
+        { id: "qd_29", instruction: "llamarse", sentenceParts: ["El gato", "Misifú."], correctAnswer: "se llama" },
+        { id: "qd_30", instruction: "levantarse", sentenceParts: ["Ustedes", "muy tarde."], correctAnswer: "se levantan" },
+        { id: "qd_31", instruction: "ponerse", sentenceParts: ["Yo", "la corbata roja."], correctAnswer: "me pongo" },
+        { id: "qd_32", instruction: "lavarse", sentenceParts: ["Nosotros", "los pies."], correctAnswer: "nos lavamos" },
+        { id: "qd_33", instruction: "despertarse", sentenceParts: ["Ella", "a las ocho."], correctAnswer: "se despierta" },
+        { id: "qd_34", instruction: "despedirse", sentenceParts: ["Tú", "de tu abuela."], correctAnswer: "te despides" },
+        { id: "qd_35", instruction: "bañarse", sentenceParts: ["Mis amigos", "en el río."], correctAnswer: "se bañan" },
+        { id: "qd_36", instruction: "mirarse", sentenceParts: ["Él", "mucho en el espejo."], correctAnswer: "se mira" },
+        { id: "qd_37", instruction: "acostarse", sentenceParts: ["Nosotros", "a medianoche."], correctAnswer: "nos acostamos" },
+        { id: "qd_38", instruction: "sentirse", sentenceParts: ["Usted", "mejor hoy."], correctAnswer: "se siente" },
+        { id: "qd_39", instruction: "vestirse", sentenceParts: ["Yo", "con ropa de deporte."], correctAnswer: "me visto" },
+        { id: "qd_40", instruction: "quedarse", sentenceParts: ["Ellos", "en el hotel."], correctAnswer: "se quedan" }
+      ]
+    },
+    {
+      id: "sec_3_d",
+      type: TaskType.VERB_BOX,
+      title: "3. Verb Conjugation - Life Experiences",
+      description: "Fellarni Presente yoki Pretérito Perfecto (hemos, han...) shaklida qo'ying.",
+      questions: [
+        { id: "qd_41", instruction: "cocinar", sentenceParts: ["Hoy mi marido y yo", "algo especial."], correctAnswer: "hemos cocinado" },
+        { id: "qd_42", instruction: "terminar", sentenceParts: ["Esta tarde yo", "mi proyecto."], correctAnswer: "he terminado" },
+        { id: "qd_43", instruction: "ir", sentenceParts: ["Esta semana ellos", "de excursión."], correctAnswer: "han ido" },
+        { id: "qd_44", instruction: "escribir", sentenceParts: ["Hace poco nosotros", "una carta."], correctAnswer: "hemos escrito" },
+        { id: "qd_45", instruction: "llamar", sentenceParts: ["Mi jefe me", "por la mañana."], correctAnswer: "ha llamado" },
+        { id: "qd_46", instruction: "ver", sentenceParts: ["¿Ya", "la nueva película vosotros?"], correctAnswer: "habéis visto" },
+        { id: "qd_47", instruction: "estar", sentenceParts: ["Nunca", "en un desierto, tú."], correctAnswer: "has estado" },
+        { id: "qd_48", instruction: "recibir", sentenceParts: ["Todavía no", "el paquete nosotros."], correctAnswer: "hemos recibido" },
+        { id: "qd_49", instruction: "tener", sentenceParts: ["Pepe", "un coche muy rápido."], correctAnswer: "tiene" },
+        { id: "qd_50", instruction: "hablar", sentenceParts: ["Siempre", "con sinceridad, él."], correctAnswer: "habla" },
+        { id: "qd_51", instruction: "comer", sentenceParts: ["Mientras", "ellos, escuchan la radio."], correctAnswer: "comen" },
+        { id: "qd_52", instruction: "brillar", sentenceParts: ["Las estrellas", "con fuerza."], correctAnswer: "brillan" },
+        { id: "qd_53", instruction: "fumar", sentenceParts: ["Antes", "mucho tabaco, yo."], correctAnswer: "fumaba" },
+        { id: "qd_54", instruction: "ver", sentenceParts: ["Antes", "dibujos los sábados, tú."], correctAnswer: "veías" },
+        { id: "qd_55", instruction: "ir", sentenceParts: ["Con mis amigos", "a la discoteca."], correctAnswer: "voy" },
+        { id: "qd_56", instruction: "ir", sentenceParts: ["Vosotros", "siempre en autobús."], correctAnswer: "vais" },
+        { id: "qd_57", instruction: "estudiar", sentenceParts: ["Nosotros", "para el examen."], correctAnswer: "estudiamos" },
+        { id: "qd_58", instruction: "beber", sentenceParts: ["Ustedes", "demasiado refresco."], correctAnswer: "beben" },
+        { id: "qd_59", instruction: "leer", sentenceParts: ["Mi madre", "novelas románticas."], correctAnswer: "lee" },
+        { id: "qd_60", instruction: "comprar", sentenceParts: ["Yo", "pan todos los días."], correctAnswer: "compro" }
+      ]
+    },
+    {
+      id: "sec_4_d",
+      type: TaskType.RECONSTRUCTION,
+      title: "4. Syntax & Word Order",
+      description: "Berilgan so'zlarni to'g'ri grammatik tartibda joylashtiring.",
+      questions: [
+        { id: "qd_61", instruction: "Build sentence", shuffledWords: ["agresivo", "tiene", "un", "Rufo", "perro"], correctAnswer: "Rufo tiene un perro agresivo." },
+        { id: "qd_62", instruction: "Build sentence", shuffledWords: ["estrellas", "cielo", "el", "en", "brillan"], correctAnswer: "Las estrellas brillan en el cielo." },
+        { id: "qd_63", instruction: "Build sentence", shuffledWords: ["seria", "mi", "es", "tío", "persona", "muy"], correctAnswer: "Mi tío es una persona muy seria." },
+        { id: "qd_64", instruction: "Build sentence", shuffledWords: ["terminado", "proyecto", "el", "he", "hoy"], correctAnswer: "Hoy he terminado el proyecto." },
+        { id: "qd_65", instruction: "Build sentence", shuffledWords: ["universidad", "mi", "lejos", "está", "muy"], correctAnswer: "Mi universidad está muy lejos." },
+        { id: "qd_66", instruction: "Build sentence", shuffledWords: ["manos", "las", "lavo", "me", "siempre"], correctAnswer: "Me lavo siempre las manos." },
+        { id: "qd_67", instruction: "Build sentence", shuffledWords: ["español", "hablamos", "nosotros", "clase", "en"], correctAnswer: "Nosotros hablamos español en clase." },
+        { id: "qd_68", instruction: "Build sentence", shuffledWords: ["manzana", "una", "roja", "ella", "come"], correctAnswer: "Ella come una manzana roja." },
+        { id: "qd_69", instruction: "Build sentence", shuffledWords: ["coche", "mi", "garaje", "el", "está", "en"], correctAnswer: "Mi coche está en el garaje." },
+        { id: "qd_70", instruction: "Build sentence", shuffledWords: ["amigos", "mis", "simpáticos", "son", "muy"], correctAnswer: "Mis amigos son muy simpáticos." },
+        { id: "qd_71", instruction: "Build sentence", shuffledWords: ["mañana", "temprano", "nos", "levantamos"], correctAnswer: "Nos levantamos temprano mañana." },
+        { id: "qd_72", instruction: "Build sentence", shuffledWords: ["película", "la", "ver", "quiero", "yo"], correctAnswer: "Yo quiero ver la película." },
+        { id: "qd_73", instruction: "Build sentence", shuffledWords: ["padre", "mi", "trabaja", "banco", "un", "en"], correctAnswer: "Mi padre trabaja en un banco." },
+        { id: "qd_74", instruction: "Build sentence", shuffledWords: ["música", "escuchamos", "nosotros", "hoy"], correctAnswer: "Nosotros escuchamos música hoy." },
+        { id: "qd_75", instruction: "Build sentence", shuffledWords: ["café", "caliente", "está", "muy", "el"], correctAnswer: "El café está muy caliente." },
+        { id: "qd_76", instruction: "Build sentence", shuffledWords: ["estudiantes", "los", "libros", "compran"], correctAnswer: "Los estudiantes compran libros." },
+        { id: "qd_77", instruction: "Build sentence", shuffledWords: ["puerta", "cerrada", "está", "llave", "con"], correctAnswer: "La puerta está cerrada con llave." },
+        { id: "qd_78", instruction: "Build sentence", shuffledWords: ["bolígrafo", "un", "necesito", "yo", "escribir", "para"], correctAnswer: "Necesito un bolígrafo para escribir." },
+        { id: "qd_79", instruction: "Build sentence", shuffledWords: ["idioma", "un", "es", "español", "bello"], correctAnswer: "El español es un idioma bello." },
+        { id: "qd_80", instruction: "Build sentence", shuffledWords: ["hoy", "comida", "la", "rica", "está", "muy"], correctAnswer: "La comida hoy está muy rica." }
+      ]
+    }
+  ]
+};
